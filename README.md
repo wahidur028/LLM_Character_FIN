@@ -5,7 +5,7 @@ Monitoring page for a research project in progress. It is updated after mileston
 | | |
 |---|---|
 | Phase | Reference run |
-| Current module | R03, revision r4 |
+| Current module | R03, revision r5 |
 | Development | code ready, run not started |
 | Independent review | code approved |
 | Modules passed | 4 of 12, tooling and archive not counted |
@@ -17,4 +17,4 @@ Monitoring page for a research project in progress. It is updated after mileston
 
 [Modules and milestones](PROJECT_STATUS.md) | [Experiments](EXPERIMENT_TRACKER.md)
 
-Last change: 2027-01-02 01:10 Korean time (2027-01-01 16:10 UTC)
+Last change: 2027-01-02 01:57 Korean time (2027-01-01 16:57 UTC)
