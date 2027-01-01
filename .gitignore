@@ -1,0 +1,6 @@
+# This repository is public: only status pages are tracked.
+*
+!.gitignore
+!README.md
+!PROJECT_STATUS.md
+!EXPERIMENT_TRACKER.md
