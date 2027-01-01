@@ -5,16 +5,16 @@ Monitoring page for a research project in progress. It is updated automatically 
 | | |
 |---|---|
 | Phase | Reference run |
-| Current module | R03, revision - |
-| Development | not started |
-| Independent review | - |
-| Modules passed | 4 of 12, tooling not counted |
-| Tests, rerun by the reviewer on current revisions | 173 passed, 0 failed |
+| Current module | R03, revision r3 |
+| Development | code ready, run not started |
+| Independent review | code approved |
+| Modules passed | 4 of 12, tooling and archive not counted |
+| Tests in the reviewer's linked reports (not all suites) | 173 passed, 0 failed |
 | Experiments completed | 0 (planned: not fixed yet) |
 | GPU use | not authorized |
-| Waiting for | owner approvals, needed for the first model run only |
+| Waiting for | the reviewer's own access to the graphics card status and confirmation of the reserved time, both from the owner |
 | Next step | first model run, once graphics card access is confirmed |
 
 [Modules and milestones](PROJECT_STATUS.md) | [Experiments](EXPERIMENT_TRACKER.md)
 
-Last change: 2027-01-01 17:53 Korean time (2027-01-01 08:53 UTC)
+Last change: 2027-01-01 22:41 Korean time (2027-01-01 13:41 UTC)
