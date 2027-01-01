@@ -9,6 +9,6 @@ Counts only. Designs and results stay private until publication.
 | Failed | 0 |
 | Running | 0 |
 
-GPU use: not authorized. No experiment runs before its independent approval.
+GPU use: launch clearance pending, nothing is running. No experiment runs before its independent approval.
 
-Last change: 2027-01-02 00:24 Korean time (2027-01-01 15:24 UTC)
+Last change: 2027-01-02 01:10 Korean time (2027-01-01 16:10 UTC)

@@ -5,16 +5,16 @@ Monitoring page for a research project in progress. It is updated after mileston
 | | |
 |---|---|
 | Phase | Reference run |
-| Current module | R03, revision r3 |
-| Development | repairing |
-| Independent review | changes requested |
+| Current module | R03, revision r4 |
+| Development | code ready, run not started |
+| Independent review | code approved |
 | Modules passed | 4 of 12, tooling and archive not counted |
 | Tests in the reviewer's linked reports (not all suites) | 173 passed, 0 failed |
 | Experiments completed | 0 (planned: not fixed yet) |
-| GPU use | not authorized |
-| Current blocker | repair and new review of the execution tooling; the reviewer's own access to the graphics card status, from the owner |
-| Next step | finish repair and review of the execution tooling, then renew the approval of the current module |
+| GPU use | launch clearance pending, nothing is running |
+| Current blocker | the reviewer's own live view of the graphics cards and verified continuous supervision, both with the owner's help; the launch review is pending |
+| Next step | preparation and safety checks of the graphics card under supervision, then a separate approval before any model run |
 
 [Modules and milestones](PROJECT_STATUS.md) | [Experiments](EXPERIMENT_TRACKER.md)
 
-Last change: 2027-01-02 00:24 Korean time (2027-01-01 15:24 UTC)
+Last change: 2027-01-02 01:10 Korean time (2027-01-01 16:10 UTC)
