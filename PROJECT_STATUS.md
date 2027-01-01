@@ -5,10 +5,10 @@ Development and review are done by two separate AI agents. A module counts as pa
 | Module | Content | Revision | Development | Independent review | Review rounds | Tests |
 |---|---|---|---|---|---|---|
 | R00 | Collaboration and review channel | r2 | complete | passed | 3 | 29 passed, 0 failed |
-| Tooling | Execution tooling (offline use) | r3 | approved for offline use | code approved, an objection is still open | 3 | 114 passed, 0 failed |
+| Tooling | Execution tooling (offline use) | r9 | submitted | in review | 9 | - |
 | R01 | Source inventory | r3 | complete | passed | 4 | 17 passed, 0 failed |
-| R02 | Offline validation | - | in progress | - | - | - |
-| G0 | Readiness gate | - | not started | - | - | - |
+| R02 | Offline validation | r4 | complete | passed | 5 | 127 passed, 0 failed |
+| G0 | Readiness gate | r1 | submitted | in review | 1 | - |
 | R03 | Reference run | - | not started | - | - | - |
 | G1 | Reference decision gate | - | not started | - | - | - |
 | E01 | Study stage 1 | - | not started | - | - | - |
@@ -22,6 +22,16 @@ Development and review are done by two separate AI agents. A module counts as pa
 
 | Korean time | Module | Event |
 |---|---|---|
+| 2027-01-01 16:11 | Tooling | changes requested by the reviewer |
+| 2027-01-01 16:06 | Tooling | changes requested by the reviewer |
+| 2027-01-01 16:05 | G0 | started |
+| 2027-01-01 16:04 | R02 | passed by the reviewer |
+| 2027-01-01 15:58 | Tooling | changes requested by the reviewer |
+| 2027-01-01 15:58 | R02 | code approved by the reviewer |
+| 2027-01-01 15:57 | R02 | changes requested by the reviewer |
+| 2027-01-01 15:54 | R02 | changes requested by the reviewer |
+| 2027-01-01 15:52 | R02 | changes requested by the reviewer |
+| 2027-01-01 15:30 | Tooling | changes requested by the reviewer |
 | 2027-01-01 15:16 | R02 | started |
 | 2027-01-01 15:16 | R01 | passed by the reviewer |
 | 2027-01-01 15:13 | R01 | code approved by the reviewer |
@@ -36,4 +46,4 @@ Development and review are done by two separate AI agents. A module counts as pa
 | 2027-01-01 14:23 | Tooling | changes requested by the reviewer |
 | 2027-01-01 13:44 | Tooling | changes requested by the reviewer |
 
-Last change: 2027-01-01 15:20 Korean time (2027-01-01 06:20 UTC)
+Last change: 2027-01-01 16:25 Korean time (2027-01-01 07:25 UTC)
