@@ -19,6 +19,17 @@ Development and review are done by two separate AI agents. A module counts as pa
 | F01 | Final audit and archive | - | not started | - | - | - |
 | Archive | Partial archive of the finished modules | r8 | complete | passed | 10 | - |
 
+## Verification summary
+
+All decisions of the reviewer on the rows above, earlier revisions included.
+
+| Decision | Times |
+|---|---|
+| Code approved | 17 |
+| Passed | 7 |
+| Changes requested | 36 |
+| Stopped by an objection | 13, of which 1 still open |
+
 ## Milestones
 
 | Korean time | Module | Event |
@@ -113,4 +124,4 @@ Development and review are done by two separate AI agents. A module counts as pa
 | 2027-01-01 13:44 | Tooling | changes requested by the reviewer |
 | 2027-01-01 13:38 | Tooling | stopped by an objection of the reviewer |
 
-Last change: 2027-01-01 22:41 Korean time (2027-01-01 13:41 UTC)
+Last change: 2027-01-01 22:52 Korean time (2027-01-01 13:52 UTC)
