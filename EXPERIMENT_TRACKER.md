@@ -11,4 +11,4 @@ Counts only. Designs and results stay private until publication.
 
 GPU use: not authorized. No experiment runs before its independent approval.
 
-Last change: 2027-01-01 16:25 Korean time (2027-01-01 07:25 UTC)
+Last change: 2027-01-01 17:53 Korean time (2027-01-01 08:53 UTC)
