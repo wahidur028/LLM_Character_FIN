@@ -9,7 +9,7 @@ Monitoring page for a research project in progress. It is updated after mileston
 | Development | finished, waiting for the decision |
 | Independent review | stopped, decision by the project owner needed |
 | Modules passed | 5 of 12, tooling and archive not counted |
-| Tests in the reviewer's linked reports (not all suites) | 173 passed, 0 failed |
+| Tests in the reviewer's linked reports (not all suites) | 391 passed, 0 failed |
 | GPU safety tests, latest outcome (not experiments) | 3 of 3 passed |
 | Failed safety test attempts so far | 1 |
 | Research experiments completed | 1 (planned: not fixed yet) |
@@ -19,4 +19,4 @@ Monitoring page for a research project in progress. It is updated after mileston
 
 [Modules and milestones](PROJECT_STATUS.md) | [Experiments](EXPERIMENT_TRACKER.md)
 
-Last change: 2027-01-02 17:32 Korean time (2027-01-02 08:32 UTC)
+Last change: 2027-01-02 17:53 Korean time (2027-01-02 08:53 UTC)
