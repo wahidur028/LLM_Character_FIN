@@ -5,11 +5,11 @@ Development and review are done by two separate AI agents. A module counts as pa
 | Module | Content | Revision | Development | Independent review | Review rounds | Tests |
 |---|---|---|---|---|---|---|
 | R00 | Collaboration and review channel | r2 | complete | passed | 3 | 29 passed, 0 failed |
-| Tooling | Execution tooling (offline use) | r15 | approved for offline use | code approved, an objection is still open | 15 | - |
+| Tooling | Execution tooling (offline use) | r16 | approved for offline use | code approved | 16 | - |
 | R01 | Source inventory | r3 | complete | passed | 4 | 17 passed, 0 failed |
 | R02 | Offline validation | r4 | complete | passed | 5 | 127 passed, 0 failed |
 | G0 | Readiness gate | r6 | complete | passed | 8 | - |
-| R03 | Reference run | r5 | code ready, run not started | code approved | 12 | - |
+| R03 | Reference run | r6 | code ready, run not started | code approved | 13 | - |
 | G1 | Reference decision gate | - | not started | - | - | - |
 | E01 | Study stage 1 | - | not started | - | - | - |
 | E02 | Study stage 2 | - | not started | - | - | - |
@@ -25,15 +25,20 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 
 | Decision | Times |
 |---|---|
-| Code approved | 26 |
+| Code approved | 28 |
 | Passed | 8 |
 | Changes requested | 41 |
-| Stopped by an objection | 16, of which 1 still open |
+| Stopped by an objection | 17, of which 0 still open |
 
 ## Milestones
 
 | Korean time | Module | Event |
 |---|---|---|
+| 2027-01-02 14:22 | R03 | code approved by the reviewer |
+| 2027-01-02 14:22 | R03 | objection settled |
+| 2027-01-02 14:22 | Tooling | code approved by the reviewer |
+| 2027-01-02 13:56 | R03 | stopped by an objection of the reviewer |
+| 2027-01-02 13:43 | Tooling | objection settled |
 | 2027-01-02 13:26 | R03 | code approved by the reviewer |
 | 2027-01-02 13:26 | Tooling | code approved by the reviewer |
 | 2027-01-02 13:14 | Tooling | changes requested by the reviewer |
@@ -145,4 +150,4 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 | 2027-01-01 13:44 | Tooling | changes requested by the reviewer |
 | 2027-01-01 13:38 | Tooling | stopped by an objection of the reviewer |
 
-Last change: 2027-01-02 13:27 Korean time (2027-01-02 04:27 UTC)
+Last change: 2027-01-02 14:23 Korean time (2027-01-02 05:23 UTC)

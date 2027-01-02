@@ -1,14 +1,25 @@
 # Experiments
 
-Counts only. Designs and results stay private until publication.
+Research experiments only, as counts. Designs and results stay private until publication.
 
 | | Count |
 |---|---|
 | Planned | not fixed yet |
 | Completed | 0 |
-| Failed | 0 |
-| Running | 0 |
+| Failed attempts | 0 |
 
-GPU use: one graphics card only; launch clearance pending, nothing is running. No experiment runs before its independent approval.
+## Work on the graphics card
 
-Last change: 2027-01-02 13:27 Korean time (2027-01-02 04:27 UTC)
+Safety tests show that work on the card can be stopped and resumed. They use no model and no research data, and they are not counted as experiments.
+
+| Step | Kind | Latest request | Failed attempts so far |
+|---|---|---|---|
+| Emergency stop | safety test, no model | passed, confirmed by the reviewer | 0 |
+| Stop, first half | safety test, no model | passed, confirmed by the reviewer | 0 |
+| Resume, second half | safety test, no model | failed, confirmed by the reviewer | 1 |
+| Model loading check | technical check, no research result | not requested | 0 |
+| Reference run | research experiment | not requested | 0 |
+
+GPU use: one graphics card only; execution is on hold, launch clearance pending. No experiment runs before its independent approval.
+
+Last change: 2027-01-02 14:23 Korean time (2027-01-02 05:23 UTC)
