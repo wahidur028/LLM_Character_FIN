@@ -9,7 +9,7 @@ Development and review are done by two separate AI agents. A module counts as pa
 | R01 | Source inventory | r3 | complete | passed | 4 | 17 passed, 0 failed |
 | R02 | Offline validation | r4 | complete | passed | 5 | 127 passed, 0 failed |
 | G0 | Readiness gate | r6 | complete | passed | 8 | - |
-| R03 | Reference run | r6 | code ready, run not started | code approved | 13 | - |
+| R03 | Reference run | r7 | code ready, run not started | code approved | 14 | - |
 | G1 | Reference decision gate | - | not started | - | - | - |
 | E01 | Study stage 1 | - | not started | - | - | - |
 | E02 | Study stage 2 | - | not started | - | - | - |
@@ -25,15 +25,18 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 
 | Decision | Times |
 |---|---|
-| Code approved | 29 |
+| Code approved | 30 |
 | Passed | 8 |
 | Changes requested | 42 |
-| Stopped by an objection | 17, of which 0 still open |
+| Stopped by an objection | 18, of which 0 still open |
 
 ## Milestones
 
 | Korean time | Module | Event |
 |---|---|---|
+| 2027-01-02 15:12 | R03 | code approved by the reviewer |
+| 2027-01-02 15:12 | R03 | objection settled |
+| 2027-01-02 14:47 | R03 | stopped by an objection of the reviewer |
 | 2027-01-02 14:39 | R03 | code approved by the reviewer |
 | 2027-01-02 14:38 | R03 | changes requested by the reviewer |
 | 2027-01-02 14:22 | R03 | code approved by the reviewer |
@@ -152,4 +155,4 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 | 2027-01-01 13:44 | Tooling | changes requested by the reviewer |
 | 2027-01-01 13:38 | Tooling | stopped by an objection of the reviewer |
 
-Last change: 2027-01-02 14:40 Korean time (2027-01-02 05:40 UTC)
+Last change: 2027-01-02 15:12 Korean time (2027-01-02 06:12 UTC)
