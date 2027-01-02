@@ -12,9 +12,9 @@ Monitoring page for a research project in progress. It is updated after mileston
 | Tests in the reviewer's linked reports (not all suites) | 173 passed, 0 failed |
 | Experiments completed | 0 (planned: not fixed yet) |
 | GPU use | launch clearance pending, nothing is running |
-| Current blocker | the reviewer's own live view of the graphics cards and verified continuous supervision, both with the owner's help; the launch review is pending |
+| Current blocker | repeated independent monitoring of the graphics cards (a first check by the reviewer succeeded) and verified continuous supervision; the launch review is pending |
 | Next step | preparation and safety checks of the graphics card under supervision, then a separate approval before any model run |
 
 [Modules and milestones](PROJECT_STATUS.md) | [Experiments](EXPERIMENT_TRACKER.md)
 
-Last change: 2027-01-02 02:57 Korean time (2027-01-01 17:57 UTC)
+Last change: 2027-01-02 12:31 Korean time (2027-01-02 03:31 UTC)
