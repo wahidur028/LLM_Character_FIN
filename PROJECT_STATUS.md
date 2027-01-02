@@ -25,15 +25,18 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 
 | Decision | Times |
 |---|---|
-| Code approved | 30 |
+| Code approved | 31 |
 | Passed | 8 |
 | Changes requested | 42 |
-| Stopped by an objection | 18, of which 0 still open |
+| Stopped by an objection | 19, of which 0 still open |
 
 ## Milestones
 
 | Korean time | Module | Event |
 |---|---|---|
+| 2027-01-02 15:38 | R03 | code approved by the reviewer |
+| 2027-01-02 15:38 | R03 | objection settled |
+| 2027-01-02 15:36 | R03 | stopped by an objection of the reviewer |
 | 2027-01-02 15:12 | R03 | code approved by the reviewer |
 | 2027-01-02 15:12 | R03 | objection settled |
 | 2027-01-02 14:47 | R03 | stopped by an objection of the reviewer |
@@ -155,4 +158,4 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 | 2027-01-01 13:44 | Tooling | changes requested by the reviewer |
 | 2027-01-01 13:38 | Tooling | stopped by an objection of the reviewer |
 
-Last change: 2027-01-02 15:12 Korean time (2027-01-02 06:12 UTC)
+Last change: 2027-01-02 15:39 Korean time (2027-01-02 06:39 UTC)

@@ -14,9 +14,9 @@ Monitoring page for a research project in progress. It is updated after mileston
 | Failed safety test attempts so far | 1 |
 | Research experiments completed | 0 (planned: not fixed yet) |
 | GPU use | one graphics card only; execution is on hold, launch clearance pending |
-| Current blocker | the model loading check failed; the repair is approved, the check must be repeated and pass; every launch needs its own approval and renewed supervision; unattended continuity of the supervision is not verified |
-| Next step | separate approvals for the model loading check and the reference run |
+| Current blocker | every launch needs its own approval and renewed supervision; unattended continuity of the supervision is not verified |
+| Next step | separate approval and supervision for the reference run |
 
 [Modules and milestones](PROJECT_STATUS.md) | [Experiments](EXPERIMENT_TRACKER.md)
 
-Last change: 2027-01-02 15:12 Korean time (2027-01-02 06:12 UTC)
+Last change: 2027-01-02 15:39 Korean time (2027-01-02 06:39 UTC)

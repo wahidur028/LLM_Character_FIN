@@ -17,9 +17,9 @@ Safety tests show that work on the card can be stopped and resumed. They use no 
 | Emergency stop | safety test, no model | passed, confirmed by the reviewer | 0 |
 | Stop, first half | safety test, no model | passed, confirmed by the reviewer | 0 |
 | Resume, second half | safety test, no model | passed, confirmed by the reviewer | 1 |
-| Model loading check | technical check, no research result | launch approval requested | 1 |
-| Reference run | research experiment | not requested | 0 |
+| Model loading check | technical check, no research result | passed, confirmed by the reviewer | 1 |
+| Reference run | research experiment | launch approval requested | 0 |
 
 GPU use: one graphics card only; execution is on hold, launch clearance pending. No experiment runs before its independent approval.
 
-Last change: 2027-01-02 15:12 Korean time (2027-01-02 06:12 UTC)
+Last change: 2027-01-02 15:39 Korean time (2027-01-02 06:39 UTC)
