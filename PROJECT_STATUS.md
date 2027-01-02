@@ -17,7 +17,7 @@ Development and review are done by two separate AI agents. A module counts as pa
 | E04 | Study stage 4 | - | not started | - | - | - |
 | E05 | Study stage 5 | - | not started | - | - | - |
 | F01 | Final audit and archive | - | not started | - | - | - |
-| Archive | Partial archive of the finished modules | r9 | complete | passed | 12 | - |
+| Archive | Partial archive of the finished modules | r11 | submitted | in review | 14 | - |
 
 ## Verification summary
 
@@ -27,14 +27,16 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 |---|---|
 | Code approved | 31 |
 | Passed | 10 |
-| Changes requested | 43 |
+| Changes requested | 44 |
 | Stopped until the project owner decides | 1 |
-| Stopped by an objection | 19, of which 0 still open |
+| Stopped by an objection | 20, of which 1 still open |
 
 ## Milestones
 
 | Korean time | Module | Event |
 |---|---|---|
+| 2027-01-02 17:23 | Archive | changes requested by the reviewer |
+| 2027-01-02 17:07 | Archive | stopped by an objection of the reviewer |
 | 2027-01-02 16:13 | G1 | stopped by the reviewer, decision by the project owner needed |
 | 2027-01-02 16:13 | R03 | passed by the reviewer |
 | 2027-01-02 16:10 | G1 | changes requested by the reviewer |
@@ -163,4 +165,4 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 | 2027-01-01 13:44 | Tooling | changes requested by the reviewer |
 | 2027-01-01 13:38 | Tooling | stopped by an objection of the reviewer |
 
-Last change: 2027-01-02 16:13 Korean time (2027-01-02 07:13 UTC)
+Last change: 2027-01-02 17:32 Korean time (2027-01-02 08:32 UTC)

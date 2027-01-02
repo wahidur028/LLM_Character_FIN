@@ -22,4 +22,4 @@ Safety tests show that work on the card can be stopped and resumed. They use no 
 
 GPU use: one graphics card only; execution is on hold, launch clearance pending. No experiment runs before its independent approval.
 
-Last change: 2027-01-02 16:13 Korean time (2027-01-02 07:13 UTC)
+Last change: 2027-01-02 17:32 Korean time (2027-01-02 08:32 UTC)
