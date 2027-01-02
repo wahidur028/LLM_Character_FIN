@@ -5,18 +5,18 @@ Monitoring page for a research project in progress. It is updated after mileston
 | | |
 |---|---|
 | Phase | Reference run |
-| Current module | R03, revision r7 |
-| Development | code ready, run not started |
-| Independent review | code approved |
-| Modules passed | 4 of 12, tooling and archive not counted |
+| Current module | G1, revision r2 |
+| Development | finished, waiting for the decision |
+| Independent review | stopped, decision by the project owner needed |
+| Modules passed | 5 of 12, tooling and archive not counted |
 | Tests in the reviewer's linked reports (not all suites) | 173 passed, 0 failed |
 | GPU safety tests, latest outcome (not experiments) | 3 of 3 passed |
 | Failed safety test attempts so far | 1 |
-| Research experiments completed | 0 (planned: not fixed yet) |
+| Research experiments completed | 1 (planned: not fixed yet) |
 | GPU use | one graphics card only; execution is on hold, launch clearance pending |
-| Current blocker | every launch needs its own approval and renewed supervision; unattended continuity of the supervision is not verified |
-| Next step | separate approval and supervision for the reference run |
+| Current blocker | the decision gate is stopped until the project owner decides; every launch needs its own approval and renewed supervision; unattended continuity of the supervision is not verified |
+| Next step | decision by the project owner on how to continue |
 
 [Modules and milestones](PROJECT_STATUS.md) | [Experiments](EXPERIMENT_TRACKER.md)
 
-Last change: 2027-01-02 15:39 Korean time (2027-01-02 06:39 UTC)
+Last change: 2027-01-02 16:13 Korean time (2027-01-02 07:13 UTC)

@@ -1,6 +1,6 @@
 # Modules and milestones
 
-Development and review are done by two separate AI agents. A module counts as passed only after the reviewer's own checks.
+Development and review are done by two separate AI agents. A module counts as passed only after the reviewer's own checks. Passed means that the work was done and reported correctly; it says nothing about the scientific result.
 
 | Module | Content | Revision | Development | Independent review | Review rounds | Tests |
 |---|---|---|---|---|---|---|
@@ -9,8 +9,8 @@ Development and review are done by two separate AI agents. A module counts as pa
 | R01 | Source inventory | r3 | complete | passed | 4 | 17 passed, 0 failed |
 | R02 | Offline validation | r4 | complete | passed | 5 | 127 passed, 0 failed |
 | G0 | Readiness gate | r6 | complete | passed | 8 | - |
-| R03 | Reference run | r7 | code ready, run not started | code approved | 14 | - |
-| G1 | Reference decision gate | - | not started | - | - | - |
+| R03 | Reference run | r7 | complete | passed | 17 | - |
+| G1 | Reference decision gate | r2 | finished, waiting for the decision | stopped, decision by the project owner needed | 2 | - |
 | E01 | Study stage 1 | - | not started | - | - | - |
 | E02 | Study stage 2 | - | not started | - | - | - |
 | E03 | Study stage 3 | - | not started | - | - | - |
@@ -26,14 +26,19 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 | Decision | Times |
 |---|---|
 | Code approved | 31 |
-| Passed | 8 |
-| Changes requested | 42 |
+| Passed | 10 |
+| Changes requested | 43 |
+| Stopped until the project owner decides | 1 |
 | Stopped by an objection | 19, of which 0 still open |
 
 ## Milestones
 
 | Korean time | Module | Event |
 |---|---|---|
+| 2027-01-02 16:13 | G1 | stopped by the reviewer, decision by the project owner needed |
+| 2027-01-02 16:13 | R03 | passed by the reviewer |
+| 2027-01-02 16:10 | G1 | changes requested by the reviewer |
+| 2027-01-02 16:01 | R03 | passed by the reviewer |
 | 2027-01-02 15:38 | R03 | code approved by the reviewer |
 | 2027-01-02 15:38 | R03 | objection settled |
 | 2027-01-02 15:36 | R03 | stopped by an objection of the reviewer |
@@ -158,4 +163,4 @@ All decisions of the reviewer on the rows above, earlier revisions included.
 | 2027-01-01 13:44 | Tooling | changes requested by the reviewer |
 | 2027-01-01 13:38 | Tooling | stopped by an objection of the reviewer |
 
-Last change: 2027-01-02 15:39 Korean time (2027-01-02 06:39 UTC)
+Last change: 2027-01-02 16:13 Korean time (2027-01-02 07:13 UTC)
